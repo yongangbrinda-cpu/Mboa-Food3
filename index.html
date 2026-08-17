@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mboa-Food | Restaurant Camerounais Authentique</title>
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="shortcut icon" href="../image/logo.jpeg" type="image/x-icon">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <div class="logo-icon"></div>
+            <span>Mboa-Food</span>
+        </div>
+
+        <div class="nav-right">
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Galerie</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="cart-icon" onclick="toggleCart()">
+                🛒 Panier
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+
+            <button class="hamburger" id="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-pattern"></div>
+        <div class="hero-shapes">
+            <div class="shape shape1"></div>
+            <div class="shape shape2"></div>
+            <div class="shape shape3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>
+                    Savourez
+                    <span class="hero-highlight">l'Authenticité</span>
+                    Camerounaise
+                </h1>
+                <p class="hero-subtitle">🇨🇲 Cuisine Traditionnelle • Saveurs d'Afrique</p>
+                <p class="hero-description">
+                    Découvrez les délices de la cuisine camerounaise préparés avec amour et passion.
+                    Des recettes authentiques transmises de génération en génération,
+                    pour un voyage culinaire inoubliable au cœur de l'Afrique.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn-primary">Commander Maintenant</a>
+                    <a href="#about" class="btn-secondary">Notre Histoire</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-main">
+                    <img src="../image/acceuil1.jpeg" alt="Plat camerounais mis en avant" width="372" height="600">
+                </div>
+                <div class="hero-badge">
+                    ⭐ 100% Authentique
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon1"></div>
+                <h3>Ingrédients Frais</h3>
+                <p>Produits locaux et biologiques sélectionnés avec soin</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon2"></div>
+                <h3>Chefs Experts</h3>
+                <p>Cuisine préparée par des chefs camerounais passionnés</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon3"></div>
+                <h3>Livraison Rapide</h3>
+                <p>Livraison à domicile dans toute la ville</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon4"></div>
+                <h3>Qualité Garantie</h3>
+                <p>Satisfaction 100% ou remboursé</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <div class="section-title">
+            <p class="subtitle">NOTRE HISTOIRE</p>
+            <h2>Tradition & Passion</h2>
+        </div>
+        <div class="about-content">
+            <div class="about-images">
+                <div class="about-img-main">
+                    <img src="../image/creator2.jpeg" alt="PDG Mboa-Food" width="390" height="425">
+                </div>
+                <div class="about-img-small">
+                    <img src="../image/chef.jpeg" alt="Chef cuisinier" width="190" height="225">
+                </div>
+            </div>
+            <div class="about-text">
+                <h3>Bienvenue chez Mboa-Food</h3>
+                <p>
+                    Fondé en 2025 à Douala, Mboa-Food est devenu la référence de la cuisine
+                    camerounaise authentique. Notre restaurant familial perpétue les traditions culinaires
+                    de nos ancêtres tout en y apportant une touche de modernité.
+                </p>
+                <p>
+                    Chaque plat est préparé avec des ingrédients soigneusement sélectionnés,
+                    en respectant les recettes traditionnelles transmises de génération en génération.
+                    Nous sommes fiers de vous faire découvrir les saveurs uniques du Cameroun.
+                </p>
+                <div class="about-features">
+                    <div class="about-feature">
+                        <div class="about-feature-icon">🏆</div>
+                        <div class="about-feature-text">
+                            <h4>1 An d'Excellence</h4>
+                            <p>Expérience reconnue</p>
+                        </div>
+                    </div>
+                    <div class="about-feature">
+                        <div class="about-feature-icon">❤️</div>
+                        <div class="about-feature-text">
+                            <h4>Recettes Familiales</h4>
+                            <p>Authenticité garantie</p>
+                        </div>
+                    </div>
+                    <div class="about-feature">
+                        <div class="about-feature-icon">🌍</div>
+                        <div class="about-feature-text">
+                            <h4>Culture Camerounaise</h4>
+                            <p>Traditions préservées</p>
+                        </div>
+                    </div>
+                    <div class="about-feature">
+                        <div class="about-feature-icon">⭐</div>
+                        <div class="about-feature-text">
+                            <h4>1000+ Clients</h4>
+                            <p>Satisfaits et fidèles</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="section-title">
+            <p class="subtitle">NOTRE CARTE</p>
+            <h2>Plats Traditionnels</h2>
+        </div>
+        <div class="menu-filters">
+            <button class="filter-btn active" onclick="filterMenu('all', event)">Tous</button>
+            <button class="filter-btn" onclick="filterMenu('plats', event)">Plats Principaux</button>
+            <button class="filter-btn" onclick="filterMenu('accompagnements', event)">Accompagnements</button>
+            <button class="filter-btn" onclick="filterMenu('boissons', event)">Boissons</button>
+        </div>
+        <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <section class="specialties-section">
+        <div class="specialties-pattern"></div>
+        <div class="section-title">
+            <p class="subtitle">NOS SPÉCIALITÉS</p>
+            <h2>Ce Qui Nous Rend Unique</h2>
+        </div>
+        <div class="specialties-grid">
+            <div class="specialty-card">
+                <div class="specialty-icon">🍛</div>
+                <h3>Ndolé Royal</h3>
+                <p>Notre version signature du plat national camerounais, préparé avec des feuilles de ndolé fraîches, des crevettes et de la viande de bœuf</p>
+            </div>
+            <div class="specialty-card">
+                <div class="specialty-icon">🦐</div>
+                <h3>Poisson Braisé</h3>
+                <p>Poisson frais du jour mariné dans nos épices secrètes et grillé à la perfection sur charbon de bois</p>
+            </div>
+            <div class="specialty-card">
+                <div class="specialty-icon">🍖</div>
+                <h3>Soya Original</h3>
+                <p>Brochettes de bœuf marinées dans notre sauce pimentée maison, un incontournable de la street-food camerounaise</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials-section">
+        <div class="section-title">
+            <p class="subtitle">TÉMOIGNAGES</p>
+            <h2>Avis de Nos Clients</h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <p class="testimonial-text">
+                    Le meilleur ndolé de Yaoundé ! Le goût me rappelle celui de ma grand-mère.
+                    Une expérience authentique et délicieuse à chaque commande.
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">AM</div>
+                    <div class="author-info">
+                        <h5>Amélie Mballa</h5>
+                        <p>Cliente fidèle</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <p class="testimonial-text">
+                    Service impeccable et livraison rapide. Les plats arrivent toujours chauds
+                    et bien présentés. Je recommande vivement !
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">JT</div>
+                    <div class="author-info">
+                        <h5>Jean Tchoupo</h5>
+                        <p>Client régulier</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <p class="testimonial-text">
+                    Enfin un restaurant qui propose de vrais plats camerounais !
+                    Les saveurs sont authentiques et les portions généreuses.
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">FN</div>
+                    <div class="author-info">
+                        <h5>Françoise Ngo</h5>
+                        <p>Amatrice de cuisine</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+        <div class="section-title">
+            <p class="subtitle">NOTRE GALERIE</p>
+            <h2>Découvrez Nos Créations</h2>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="../image/ndolet 2.jpeg" alt="Ndolé traditionnel">
+                <div class="gallery-overlay">
+                    <h4>Ndolé Traditionnel</h4>
+                    <p>Plat signature</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="../image/poisson braisse.jpeg" alt="Poisson braisé">
+                <div class="gallery-overlay">
+                    <h4>Poisson Braisé</h4>
+                    <p>Fraîcheur du jour</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="../image/soya.jpeg" alt="Soya épicé">
+                <div class="gallery-overlay">
+                    <h4>Soya Épicé</h4>
+                    <p>Street-food camerounaise</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="../image/achu.jpeg" alt="Achu">
+                <div class="gallery-overlay">
+                    <h4>Achu</h4>
+                    <p>Délice du Sud-Ouest</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="../image/porc.jpeg" alt="Porc grillé">
+                <div class="gallery-overlay">
+                    <h4>Porc Grillé</h4>
+                    <p>Très savoureux</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="../image/sauce arachide.jpeg" alt="Sauce arachide">
+                <div class="gallery-overlay">
+                    <h4>Sauce Arachide</h4>
+                    <p>Accompagnement parfait</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="../image/taro.jpeg" alt="Taro">
+                <div class="gallery-overlay">
+                    <h4>Taro</h4>
+                    <p>De chaque dimanche</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="../image/beignet.jpeg" alt="Beignet haricot">
+                <div class="gallery-overlay">
+                    <h4>Beignet Haricot</h4>
+                    <p>Le goût</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="contact">
+        <div class="cta-shapes">
+            <div class="cta-shape cta-shape1"></div>
+            <div class="cta-shape cta-shape2"></div>
+        </div>
+        <div class="cta-content">
+            <h2>Commandez Maintenant !</h2>
+            <p>
+                Découvrez les saveurs authentiques du Cameroun livrées directement chez vous.
+                Une expérience culinaire unique vous attend !
+            </p>
+            <div class="cta-buttons">
+                <a href="#menu" class="btn-primary">Voir le Menu</a>
+                <a href="https://wa.me/237683592382" class="btn-secondary">📞 +237 683-592-382</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Votre Panier</h3>
+            <button class="close-cart" onclick="toggleCart()">×</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty">
+                <div class="cart-empty-icon">🛒</div>
+                <p>Votre panier est vide</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total">
+                <span class="cart-total-label">Total</span>
+                <span class="cart-total-amount" id="cartTotal">0 FCFA</span>
+            </div>
+            <button class="checkout-btn" onclick="checkout()">Commander</button>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay" onclick="toggleCart()"></div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Mboa-Food</h4>
+                <p>Restaurant de cuisine camerounaise authentique à Douala</p>
+                <p>📍 Bonapriso, Douala- Cameroun</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">📘</a>
+                    <a href="#" class="social-link">📷</a>
+                    <a href="#" class="social-link">🐦</a>
+                    <a href="#" class="social-link">📱</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Horaires</h4>
+                <p>Lundi - Samedi</p>
+                <p>10h00 - 22h00</p>
+                <p>Dimanche</p>
+                <p>11h00 - 21h00</p>
+            </div>
+            <div class="footer-section">
+                <h4>Liens Rapides</h4>
+                <a href="#menu">Notre Menu</a>
+                <a href="#about">À Propos</a>
+                <a href="#gallery">Galerie</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>📞 +237 683-59-23-82</p>
+                <p>📧 yongangbrinda@gmail.com</p>
+                <p>💬 WhatsApp: +237 683-592-383</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Mboa-Food Tous droits réservés | Made with ❤️ in Cameroon 🇨🇲</p>
+        </div>
+    </footer>
+
+    <script src="../js/index.js"></script>
+</body>
+</html>
